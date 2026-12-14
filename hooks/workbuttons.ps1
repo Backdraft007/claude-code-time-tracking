@@ -36,7 +36,7 @@ if (Test-Path $conf) {
     }
 }
 if (-not $url) { $url = 'https://workbuttons.de' }
-if (-not $apiKey) { Warn 'WORKBUTTONS_API_KEY is missing (environment or .workbuttons.conf).'; exit 0 }
+if (-not $apiKey) { Warn 'API key missing. Plugin: run /plugin configure workbuttons@workbuttons. Otherwise set WORKBUTTONS_API_KEY (environment or .workbuttons.conf).'; exit 0 }
 
 $cwd = if ($hookInput -and $hookInput.cwd) { $hookInput.cwd } else { (Get-Location).Path }
 $session = if ($hookInput -and $hookInput.session_id) { $hookInput.session_id } else { 'unknown' }

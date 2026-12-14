@@ -50,7 +50,7 @@ if [ -f "$CONF" ]; then
 fi
 : "${WORKBUTTONS_URL:=https://workbuttons.de}"
 if [ -z "${WORKBUTTONS_API_KEY:-}" ]; then
-  warn "WORKBUTTONS_API_KEY is missing (environment or ~/.workbuttons.conf)."
+  warn "API key missing. Plugin: run /plugin configure workbuttons@workbuttons. Otherwise set WORKBUTTONS_API_KEY (environment or ~/.workbuttons.conf)."
   exit 0
 fi
 
