@@ -1,0 +1,12 @@
+{
+  "name": "workbuttons",
+  "owner": { "name": "Workbuttons", "url": "https://workbuttons.de" },
+  "description": "Time tracking for Claude Code with Workbuttons",
+  "plugins": [
+    {
+      "name": "workbuttons",
+      "source": "./",
+      "description": "Automatic time tracking for Claude Code with Workbuttons"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "workbuttons",
+  "version": "1.0.0",
+  "description": "Automatic time tracking for Claude Code: starts the Workbuttons timer of the matching project with every prompt and stops it when the session ends.",
+  "author": { "name": "Workbuttons", "url": "https://workbuttons.de" },
+  "homepage": "https://workbuttons.de/claude-code",
+  "network": { "hosts": ["workbuttons.de"] },
+  "repository": "https://github.com/Backdraft007/claude-code-time-tracking",
+  "license": "MIT",
+  "keywords": ["time-tracking", "timer", "hooks", "productivity", "workbuttons"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Workbuttons API key",
+      "description": "Create a key on the Account page at https://workbuttons.de (API included from the Plus plan).",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}
